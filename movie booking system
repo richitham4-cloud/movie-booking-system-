@@ -1,7 +1,7 @@
 movies = {
     1: {"name": "Avengers", "price": 200},
-    2: {"name": "Interstellar", "price": 180},
-    3: {"name": "Inception", "price": 150}
+    2: {"name": "Space mission", "price": 380},
+    3: {"name": "Dhurandhar", "price": 850}
 }
 
 timings = ["10:00 AM", "2:00 PM", "6:00 PM"]
