@@ -6,7 +6,7 @@ movies = {
 
 timings = ["10:00 AM", "2:00 PM", "6:00 PM"]
 
-seats = [0] * 10   
+seats = [0,1] * 10   
 
 def display_movies():
     print("\nAvailable Movies:")
